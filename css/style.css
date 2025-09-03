@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(6, 93, 50);
+    background-color: #b0fdbb;
+
+}
+.nome {
+   background-color: #ab0f45;
+   color: #ffffff;
+    margin:25px;
+    font-size: 35px;
+    text-align: center;
+    padding: 20px;
+}
+.assunto{
+   background-color: #b0fdbb;
+   color: #4b262f;
+    margin:25px;
+    font-size: 25px;
+    text-align: left;
+    padding: 20px;
+}
+
